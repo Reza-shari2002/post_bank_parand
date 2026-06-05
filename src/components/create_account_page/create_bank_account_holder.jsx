@@ -11,10 +11,9 @@ function Create_bank_account_holder() {
 const handleCopy = async () => {
   try {
     if (navigator.clipboard && window.isSecureContext) {
-      // روش جدید (برای HTTPS)
+    
       await navigator.clipboard.writeText(authCode);
     } else {
-      // روش جایگزین برای موبایل و HTTP
       const textArea = document.createElement("textarea");
       textArea.value = authCode;
       textArea.style.position = "fixed";
@@ -111,12 +110,12 @@ const handleCopy = async () => {
           </div>
         </div>
 
-        {/* محتوای مخفی که بعد از کپی ظاهر می‌شود */}
+        
         <div className={`transition-all duration-1000 ease-in-out ${
           copied ? "mt-12 opacity-100 translate-y-0" : "h-0 opacity-0 translate-y-10 overflow-hidden pointer-events-none"
         }`}>
           
-          {/* گام دوم: دانلود از بازار */}
+          
           <div className="mb-8 rounded-3xl border border-blue-100 bg-blue-50/50 p-6 dark:border-blue-900/30 dark:bg-blue-950/20">
             <div className="flex items-start gap-4">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-600 text-white font-bold">
@@ -136,7 +135,7 @@ const handleCopy = async () => {
                   rel="noreferrer"
                   className="mt-5 inline-flex items-center gap-3 rounded-xl bg-[#17823F] hover:bg-[#126631] px-5 py-3 text-sm font-bold text-white shadow-md transition-all hover:scale-[1.02] active:scale-95"
                 >
-                  {/* لوگوی کافه‌بازار به‌صورت SVG خالص */}
+                  
                   <img className="h-10 w-16 shrink-0 fill-current" viewBox="0 0 50 50" src={bazaarLogo}>
                   </img>
                   دریافت مستقیم از کافه‌بازار
@@ -148,7 +147,7 @@ const handleCopy = async () => {
             </div>
           </div>
 
-          {/* گام سوم و توضیحات نهایی */}
+       
           <div className="space-y-6">
             <div className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-800 font-bold dark:bg-slate-800 dark:text-slate-200">
@@ -162,7 +161,7 @@ const handleCopy = async () => {
               </div>
             </div>
 
-            {/* بخش هشدار مدارک */}
+         
             <div className="rounded-2xl border border-amber-100 bg-amber-50/50 p-6 dark:border-amber-900/30 dark:bg-amber-950/20">
               <div className="flex gap-4">
                 <span className="text-2xl">⚠️</span>
@@ -178,7 +177,7 @@ const handleCopy = async () => {
             </div>
           </div>
 
-          {/* فوتر کوچک */}
+         
           <p className="mt-12 text-center text-xs text-slate-400">
             تمامی حقوق این راهنما متعلق به واحد آموزش پست‌بانک می‌باشد.
           </p>

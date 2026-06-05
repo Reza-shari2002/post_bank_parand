@@ -5,8 +5,7 @@ function Header({ children }) {
   const [open, setOpen] = useState(false);
   const [now, setNow] = useState(new Date());
 
-  // ناوبری تک‌صفحه‌ای (آیتم‌ها حذف شدند طبق درخواست شما)
-  // اگر بعداً خواستید، می‌تونیم فقط "مراحل" و "سوالات" رو برگردونیم.
+ 
   const nav = useMemo(() => [], []);
 
   useEffect(() => {
@@ -62,7 +61,7 @@ function Header({ children }) {
         }}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          {/* برند */}
+          
           <a
             href="#top"
             onClick={scrollTo("#top")}
@@ -100,9 +99,9 @@ function Header({ children }) {
             </div>
           </a>
 
-          {/* سمت چپ: ساعت/تاریخ + CTA + منوی موبایل */}
+      
           <div className="flex items-center gap-2">
-            {/* تاریخ/ساعت (دسکتاپ) */}
+           
             <div
               className="
                 hidden lg:flex flex-col items-end rounded-2xl
@@ -118,10 +117,10 @@ function Header({ children }) {
               </div>
             </div>
 
-            {/* دکمه شروع افتتاح حساب (کنار تاریخ/ساعت) */}
+     
 
 
-            {/* منوی موبایل */}
+        
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
@@ -163,10 +162,10 @@ function Header({ children }) {
           </div>
         </div>
 
-        {/* پنل موبایل (بدون نوبار آیتم‌ها) */}
+      
         <div className={open ? "md:hidden" : "hidden md:hidden"}>
           <div className="mx-auto max-w-7xl space-y-3 px-4 pb-4 sm:px-6 lg:px-8">
-            {/* تاریخ/ساعت موبایل */}
+          
             <div
               className="
                 flex items-center justify-between rounded-3xl
@@ -182,10 +181,9 @@ function Header({ children }) {
               </div>
             </div>
 
-            {/* فقط CTA در موبایل */}
+         
             
 
-            {/* نوار اطلاع کوتاه */}
             <div className="rounded-3xl border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-900 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-100">
               <span className="font-extrabold">نکته:</span> برای تکمیل فرایند،
               اطلاعات هویتی و شماره تماس معتبر لازم است.
